@@ -1,0 +1,2 @@
+# AdMob hesabı açılınca bu satırın başındaki # işaretini kaldır ve pub-XXXXXXXXXXXXXXXX yerine kendi yayıncı kimliğini yaz.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
