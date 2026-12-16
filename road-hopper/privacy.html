@@ -15,14 +15,24 @@
 <body>
 <header><img src="icon.png" alt=""><div><h1>Road Hopper</h1><div class="muted">Privacy Policy · Gizlilik Politikası</div></div></header>
 <nav><a href="#en">English</a><a href="#tr">Türkçe</a><a href="support.html">Support / Destek</a></nav>
-<p class="muted">Last updated / Son güncelleme: 4 December 2026</p>
+<p class="muted">Last updated / Son güncelleme: 17 December 2026</p>
 
 <section id="en">
 <h2>English</h2>
 <p>Road Hopper ("the app") is a free mobile game made by an independent developer (GitHub: <b>denizcankelle</b>). This policy explains what data the app and its advertising partners handle.</p>
 
 <h3>1. Data the app stores</h3>
-<p>The app has no accounts and no servers of its own. Your game progress (coins, unlocked cars, high score, reached level, daily reward streak, sound and language settings) is stored <b>only on your device</b>. It is not sent to the developer. Deleting the app deletes this data.</p>
+<p>The app has no accounts. Your game progress (coins, unlocked cars, high score, reached level, daily reward streak, sound and language settings) is stored <b>only on your device</b>. Deleting the app deletes this data. The only data sent to the developer is the optional online Top 10 described below.</p>
+
+<h3>1a. Online World Top 10</h3>
+<p>The title screen has a <b>Top 10</b> ranking. Joining it is optional: nothing is sent until you choose a nickname. When you do, the app sends the following to our ranking server, which runs on <b>Cloudflare</b> (Cloudflare Workers and D1 database):</p>
+<ul>
+  <li><b>Nickname</b> you type (2–12 characters). It does not have to be your real name. It is shown publicly in the Top 10 and passes a profanity filter.</li>
+  <li><b>Score</b> of your best game, with that game's duration and stage numbers (used only to reject impossible scores), and the platform (iOS, Android, Huawei or web).</li>
+  <li>A <b>random player number</b> (UUID) created on your device the first time you use the ranking. It is not linked to your name, email, device or advertising identifier and is not used for tracking; it only lets the server keep one entry per player and show your own rank.</li>
+  <li><b>Reports:</b> if you report a nickname as inappropriate, the reported nickname, your random player number and the time are stored so we can review it. A nickname reported by several players is hidden automatically. "Hide this player" only works on your device and sends nothing.</li>
+</ul>
+<p>Like any web service, Cloudflare processes your IP address to deliver the request; we do not store it. Ranking entries are kept while the Top 10 runs. To have your entry or nickname deleted, or to report a name, email <a href="mailto:destek@pikselusone.com">destek@pikselusone.com</a> with your nickname. The address is also shown on the Top 10 screen. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
 <h3>2. Advertising</h3>
 <p>The app is free and shows ads. The developer does not collect personal data, but these advertising services do:</p>
@@ -44,10 +54,10 @@
 <p>The app is not directed at children under 13 and does not knowingly collect personal data from them. If you believe a child has provided personal data, contact us and it will be addressed.</p>
 
 <h3>5. Your rights</h3>
-<p>Depending on where you live (for example under the GDPR or Turkey's KVKK) you may have the right to access, correct or delete personal data and to object to its processing. The developer holds no personal data about you. For data held by Google or Huawei, use their privacy tools linked above.</p>
+<p>Depending on where you live (for example under the GDPR or Turkey's KVKK) you may have the right to access, correct or delete personal data and to object to its processing. The developer holds no personal data about you apart from an optional Top 10 entry (nickname, score, random player number), which you can have deleted by emailing <a href="mailto:destek@pikselusone.com">destek@pikselusone.com</a>. For data held by Google or Huawei, use their privacy tools linked above.</p>
 
 <h3>6. Changes and contact</h3>
-<p>This policy may be updated; the date above shows the latest version. For questions, see the <a href="support.html">support page</a>.</p>
+<p>This policy may be updated; the date above shows the latest version. For questions, see the <a href="support.html">support page</a> or email <a href="mailto:destek@pikselusone.com">destek@pikselusone.com</a>.</p>
 </section>
 
 <hr>
@@ -57,7 +67,17 @@
 <p>Road Hopper ("uygulama"), bağımsız bir geliştiricinin (GitHub: <b>denizcankelle</b>) yaptığı ücretsiz bir mobil oyundur. Bu politika, uygulamanın ve reklam iş ortaklarının hangi verileri işlediğini açıklar.</p>
 
 <h3>1. Uygulamanın sakladığı veriler</h3>
-<p>Uygulamada hesap yoktur, kendine ait bir sunucusu yoktur. Oyun ilerlemen (coinler, açılan arabalar, rekor, ulaşılan bölüm, günlük ödül serisi, ses ve dil ayarları) <b>yalnızca cihazında</b> saklanır ve geliştiriciye gönderilmez. Uygulamayı silince bu veriler de silinir.</p>
+<p>Uygulamada hesap yoktur. Oyun ilerlemen (coinler, açılan arabalar, rekor, ulaşılan bölüm, günlük ödül serisi, ses ve dil ayarları) <b>yalnızca cihazında</b> saklanır. Uygulamayı silince bu veriler de silinir. Geliştiriciye gönderilen tek veri, aşağıda anlatılan isteğe bağlı çevrimiçi Top 10'dur.</p>
+
+<h3>1a. Çevrimiçi Dünya Top 10</h3>
+<p>Başlık ekranında bir <b>Top 10</b> sıralaması var. Katılmak isteğe bağlıdır: bir takma ad seçmedikçe hiçbir şey gönderilmez. Seçersen uygulama şunları <b>Cloudflare</b> üzerinde çalışan (Cloudflare Workers ve D1 veritabanı) sıralama sunucumuza gönderir:</p>
+<ul>
+  <li>Yazdığın <b>takma ad</b> (2–12 karakter). Gerçek adın olmak zorunda değil. Top 10'da herkese açık görünür ve küfür filtresinden geçer.</li>
+  <li>En iyi oyununun <b>skoru</b>; o oyunun süresi ve bölüm numaraları (yalnızca imkânsız skorları elemek için) ve platform (iOS, Android, Huawei veya web).</li>
+  <li>Sıralamayı ilk kullandığında cihazında oluşturulan <b>rastgele bir oyuncu numarası</b> (UUID). Adına, e-postana, cihazına ya da reklam kimliğine bağlı değildir ve izleme için kullanılmaz; yalnızca sunucunun her oyuncu için tek kayıt tutmasını ve kendi sıranı göstermesini sağlar.</li>
+  <li><b>Bildirimler:</b> bir takma adı uygunsuz diye bildirirsen bildirilen ad, senin rastgele oyuncu numaran ve zaman incelemek için saklanır. Birkaç oyuncunun bildirdiği ad otomatik gizlenir. "Bu oyuncuyu gizle" yalnızca senin cihazında çalışır, hiçbir şey göndermez.</li>
+</ul>
+<p>Her web hizmetinde olduğu gibi Cloudflare isteği iletmek için IP adresini işler; biz saklamayız. Sıralama kayıtları Top 10 yayında olduğu sürece tutulur. Kaydının ya da takma adının silinmesi veya bir adı bildirmek için takma adınla birlikte <a href="mailto:destek@pikselusone.com">destek@pikselusone.com</a> adresine yaz. Bu adres Top 10 ekranında da yazar. Ayrıntılar: <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Gizlilik Politikası</a>.</p>
 
 <h3>2. Reklamlar</h3>
 <p>Uygulama ücretsizdir ve reklam gösterir. Geliştirici kişisel veri toplamaz; ancak şu reklam hizmetleri toplayabilir:</p>
@@ -79,10 +99,10 @@
 <p>Uygulama 13 yaş altı çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamaz. Bir çocuğun kişisel veri paylaştığını düşünüyorsan bize ulaş, gereği yapılır.</p>
 
 <h3>5. Hakların</h3>
-<p>Yaşadığın yere göre (ör. KVKK veya GDPR) kişisel verilerine erişme, düzeltme, silme ve işlenmesine itiraz etme hakların olabilir. Geliştirici senin hakkında kişisel veri tutmaz. Google veya Huawei'nin tuttuğu veriler için yukarıdaki bağlantılardaki gizlilik araçlarını kullanabilirsin.</p>
+<p>Yaşadığın yere göre (ör. KVKK veya GDPR) kişisel verilerine erişme, düzeltme, silme ve işlenmesine itiraz etme hakların olabilir. Geliştirici, isteğe bağlı Top 10 kaydın (takma ad, skor, rastgele oyuncu numarası) dışında senin hakkında veri tutmaz; bu kaydı <a href="mailto:destek@pikselusone.com">destek@pikselusone.com</a> adresine yazarak sildirebilirsin. Google veya Huawei'nin tuttuğu veriler için yukarıdaki bağlantılardaki gizlilik araçlarını kullanabilirsin.</p>
 
 <h3>6. Değişiklikler ve iletişim</h3>
-<p>Bu politika güncellenebilir; en güncel sürümün tarihi yukarıda yazar. Sorular için <a href="support.html">destek sayfasına</a> bak.</p>
+<p>Bu politika güncellenebilir; en güncel sürümün tarihi yukarıda yazar. Sorular için <a href="support.html">destek sayfasına</a> bak ya da <a href="mailto:destek@pikselusone.com">destek@pikselusone.com</a> adresine yaz.</p>
 </section>
 </body>
 </html>
